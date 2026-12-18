@@ -1,0 +1,4 @@
+1. On cree d'abord un environnement 
+2. On installe dbt-snowflake et dbt-core
+3. Dans Snowflake On cree active d'abord le role accountadmin, puis on un DWH, une DB et un role auquel on donne le droit d'accés total aux 2 autres entités.
+4. 
